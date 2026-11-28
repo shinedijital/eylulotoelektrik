@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--eyllotoelektrik-1vb.com/sitemap.xml
