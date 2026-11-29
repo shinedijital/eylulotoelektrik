@@ -278,7 +278,8 @@ h2{font-style:italic;font-size:clamp(38px,5vw,60px)}
 .film{background:linear-gradient(115deg,#1D1D20 62%,#2A1214 62%)}
 .video-kart{border-radius:6px;border-color:var(--bl);box-shadow:0 30px 70px rgba(0,0,0,.55);flex:none}
 .oynat{background:rgba(212,34,43,.94);box-shadow:0 0 0 12px rgba(212,34,43,.25)}
-.video-alt{font:600 14px Barlow,sans-serif;border-radius:3px}.ses{background:var(--bl);border-radius:3px}
+.ses-dugme{left:auto;right:12px;bottom:12px;width:44px;height:44px;padding:0;gap:0;justify-content:center;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(12,12,14,.65)}
+.ses-dugme svg{width:22px;height:22px}.ses-dugme .s-acik,.ses-dugme.acik-ses .s-kapali{display:none}.ses-dugme.acik-ses{background:var(--bl)}.ses-dugme.acik-ses .s-acik{display:inline}
 .film .video-sag{justify-content:center}
 
 /* ariza bul */
