@@ -262,11 +262,10 @@ h2{font-style:italic;font-size:clamp(38px,5vw,60px)}
 .h4-bant{position:absolute;z-index:1;right:0;top:34px;background:var(--bl);padding:18px 56px 18px 76px;clip-path:polygon(34px 0,100% 0,100% 100%,0 100%);display:flex;flex-direction:column}
 .h4-bant b{font:italic 800 38px/1.05 var(--h)}.h4-bant span{font-weight:600}
 
-/* sayi seridi: sagda Netlify rozeti icin bosluk */
+/* sayi seridi */
 .sayilar{background:var(--bl);padding:26px 0}
 .sayi-ic{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
 .sayi-ic b{display:block;font:italic 800 56px/1 var(--h)}.sayi-ic span{font-weight:700;font-size:13.5px;letter-spacing:.07em;text-transform:uppercase}
-@media (min-width:861px){.sayilar .sayi-ic{width:auto;margin:0;padding:0 230px 0 4vw}}
 
 /* hizmet kartlari */
 .kart{background:var(--n2)}.kart::before{display:none}
@@ -319,12 +318,12 @@ h2{font-style:italic;font-size:clamp(38px,5vw,60px)}
 .kutu,.mini,.minis a{border-radius:4px}.no-liste li::before{border-radius:3px;border-color:var(--bl);font-family:Barlow,sans-serif}
 .mini b{font:700 17px Barlow,sans-serif}
 
-/* cta + footer (sag altta rozet payi) */
+/* cta + footer */
 .cta{background:var(--bl)}.cta-ust{font-style:italic;text-transform:uppercase}.cta-tel{font-style:italic;font-weight:800;letter-spacing:0}
-.alt{border-top:4px solid var(--bl);padding-bottom:40px}
+.alt{border-top:4px solid var(--bl)}
 
-/* sabit dugmeler: solda; sag alt kose bos */
-.sabit{transition:opacity .25s,transform .25s}
+/* sabit dugmeler: masaustunde sag alt, mobilde tam genislik alt bar */
+.sabit{left:auto;right:18px;transition:opacity .25s,transform .25s}
 @media (min-width:641px){.sabit.gizle{opacity:0;transform:translateY(90px);pointer-events:none}}
 
 @media (max-width:1100px){.galeri{grid-template-columns:repeat(3,1fr)}.yorum4-ic{grid-template-columns:1fr;gap:36px}}
@@ -340,8 +339,6 @@ h2{font-style:italic;font-size:clamp(38px,5vw,60px)}
  body{font-size:16.5px}
  .h4 h1{font-size:clamp(50px,15.5vw,76px)}
  .galeri{grid-template-columns:1fr 1fr}.yorum4 ul{grid-template-columns:1fr}.puan{font-size:110px}
- .sabit{background:rgba(16,16,18,.96)}
+ body{padding-bottom:76px}
+ .sabit{left:0;right:0;bottom:0;padding-bottom:calc(10px + env(safe-area-inset-bottom));background:rgba(16,16,18,.96)}
 }
-
-/* mobil: rozetin durdugu alt serit duz zemin kalsin */
-@media (max-width:640px){.sabit::after{content:"";position:absolute;left:0;right:0;top:100%;height:64px;background:#101012}}
